@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+/.local/
+/data/raw/
+/results/
+.Rhistory
+.RData
+.env

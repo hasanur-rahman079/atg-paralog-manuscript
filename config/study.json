@@ -1,0 +1,10 @@
+{
+  "discovery": {
+    "GSE4290": {"context": "historical GBM vs epilepsy tissue", "platform": "GPL570", "expected": [81, 23, 76]},
+    "GSE33000": {"context": "AD vs non-demented BA9", "platform": "GPL4372", "expected": [310, 157, 157]},
+    "GSE76894": {"context": "T2D vs non-diabetic organ-donor islets", "platform": "GPL570", "expected": [19, 84, 0]},
+    "GSE16879": {"context": "active colonic Crohn's before first infliximab vs colon controls", "platform": "GPL570", "expected": [19, 6, 108]}
+  },
+  "primary_pairs": [["ULK1", "ULK2"], ["ATG2A", "ATG2B"], ["ATG9A", "ATG9B"], ["BECN1", "BECN2"], ["ATG16L1", "ATG16L2"], ["WIPI1", "WIPI2"]],
+  "panel": ["ULK1", "ULK2", "ATG2A", "ATG2B", "ATG3", "ATG4A", "ATG4B", "ATG4C", "ATG4D", "ATG5", "BECN1", "BECN2", "ATG7", "MAP1LC3A", "MAP1LC3B", "MAP1LC3C", "GABARAP", "GABARAPL1", "GABARAPL2", "ATG9A", "ATG9B", "ATG10", "ATG12", "ATG13", "ATG14", "ATG16L1", "ATG16L2", "WIPI1", "WIPI2", "WDR45B", "WDR45", "ATG101", "RB1CC1", "PIK3C3", "PIK3R4"]
+}

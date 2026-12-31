@@ -1,0 +1,4 @@
+discovery_series	gene_a	gene_b	predicted_direction	candidate_replication_series	replication_status
+GSE4290	ATG2A	ATG2B	positive	GSE16011	pending_cohort_and_assay_audit
+GSE4290	WIPI1	WIPI2	positive	GSE16011	pending_cohort_and_assay_audit
+GSE16879	WIPI1	WIPI2	positive	GSE179285	pending_cohort_and_assay_audit

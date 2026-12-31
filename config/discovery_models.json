@@ -1,0 +1,13 @@
+{
+  "primary_variant": "main",
+  "assay_status_primary": "both_pass_pooled_screen",
+  "discovery_fdr": 0.05,
+  "models": {
+    "GSE4290": {"formula": "~ group", "variants": ["main", "exclude_flags", "explicit_labels"]},
+    "GSE76894": {"formula": "~ group + age + sex + bmi + factor(batch)", "variants": ["main", "exclude_flags"]},
+    "GSE16879": {"formula": "~ group", "variants": ["main", "exclude_flags", "leave_one_control"]}
+  },
+  "qc_decision": "Retain all eligible arrays in main: none failed integrity checks; single-metric flags are not evidence of failure. Test exclusion of any technical or distance flag as a sensitivity.",
+  "low_signal_decision": "Estimate for transparency, but no primary discovery q-value and no forwarding as a primary discovery.",
+  "unavailable_cohorts": {"GSE33000": "unresolved_platform_specificity"}
+}
